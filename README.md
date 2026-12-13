@@ -1,5 +1,9 @@
 # Sistema de Venda de Ingressos
 
+![Tela de ingressos](ingressos.png)
+
+
+
 Plataforma para vender ingressos online, controlar lotes e validar a entrada do público com QR Code — sem filas confusas nem listas impressas na portaria.
 
 ## O problema
